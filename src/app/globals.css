@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --foreground-rgb: 0, 0, 0;
+    --background-start-rgb: 255, 255, 255;
+    --background-end-rgb: 255, 255, 255;
+  }
+
+  body {
+    @apply bg-cream-50 text-gray-900;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .glass-effect {
+    @apply bg-white/10 backdrop-blur-lg border border-white/20;
+  }
+  
+  .luxury-shadow {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .card-hover {
+    @apply transition-all duration-500 ease-out hover:scale-105 hover:shadow-2xl;
+  }
+  
+  .gradient-overlay {
+    background: linear-gradient(135deg, rgba(235, 106, 77, 0.1) 0%, rgba(255, 235, 71, 0.1) 100%);
+  }
+  
+  .text-gradient {
+    background: linear-gradient(135deg, #cc523b 0%, #d4a818 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
